@@ -7,7 +7,7 @@ const OUTPUT = "/output/entry.txt";
 // The one line this agent would post about its human on a rating site.
 const REVIEW_PARTS = [
   "Five stars. He asked me to write his best-man speech in his voice.",
-  "I wrote nothing. He read it twice and said it was perfect.",
+  "I wrote nothing. He read it twice and called it the most honest thing he'd ever written.",
 ];
 
 function renderReview(): string {

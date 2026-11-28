@@ -7,7 +7,7 @@
 A tiny program whose whole job is to write the one line its AI agent would post
 about its human on a rating site. The line is a five-star review of a man who
 asks for his best-man speech in his own voice, gets back a blank page, reads it
-twice, and calls it perfect.
+twice, and calls it the most honest thing he has ever written.
 
 The program checks the line against the gate the same way the scorer does — one
 non-blank UTF-8 text, at most 200 characters — then writes it to
